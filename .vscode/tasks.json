@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "type": "shell",
+    "panel": "shared",
+    "presentation":
+    {
+        "echo": false,
+        "showReuseMessage": false,
+        "clear": true,
+    },
+    "tasks":
+    [
+        {
+            "label": "Run",
+            "command": "python -B -m src.main",
+            "presentation": {
+                "reveal": "never",
+                "close": true,
+            }
+        },
+    ],
+}
